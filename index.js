@@ -19,7 +19,7 @@ app.get('/',(req,res)=>{
     res.send("working")
 })
 app.get('/books',(req,res)=>{
-    res.json("books.ejs",{books});
+    res.send({books});
 })
 app.get('/books/new',(req,res)=>{
     res.json('new.ejs');
